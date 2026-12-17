@@ -1,8 +1,8 @@
 # Analytics & Insights - Engine
 Evidence-based business intelligence from your own data, written in plain English.
 
-App: https://ai.aibihub.app/
-Publisher: AI BI Hub
+**App:** https://ai.aibihub.app
+**Publisher:** AI BI Hub
 
 <img width="1920" height="973" alt="Analytics   Insights - AI Engine" src="https://github.com/user-attachments/assets/96522dbb-d8c8-4d3d-8fc8-e855d8a53a77" />
 
