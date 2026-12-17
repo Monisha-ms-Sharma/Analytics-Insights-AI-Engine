@@ -3,7 +3,7 @@ Evidence-based business intelligence from your own data, written in plain Englis
 
 **App:** https://ai.aibihub.app
 
-**Publisher:** AI BI Hub
+**Publisher:** AI BI Hub: https://aibihub.app
 
 
 
